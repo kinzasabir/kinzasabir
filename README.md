@@ -1,55 +1,67 @@
-# Hi, I'm Kinza Sabir 👋
+# Hi, I'm Kinza Sabir
 
-**BSCS Student • AI / LLM Engineering • Python**
+**Computer Science • AI & Software**
 
-I build practical AI-powered applications that connect large language models with real project data, APIs, and backend systems. My work focuses on turning AI capabilities into usable products, from RAG-based chatbots to data-driven academic tools.
+I build practical AI applications that turn ideas into usable products, with a focus on LLMs, RAG, and intelligent software systems.
 
-[LinkedIn](https://www.linkedin.com/in/kinzasabir/) · [GitHub](https://github.com/kinzasabir)
+[LinkedIn](https://www.linkedin.com/in/kinzasabir/) · [GitHub](https://github.com/kinza03)
+
+---
 
 ## What I Build
 
-- LLM-powered applications
-- Retrieval-Augmented Generation (RAG)
-- AI + backend systems
-- AI-powered analytics and recommendations
+* LLM-powered applications
+* Retrieval-Augmented Generation (RAG)
+* AI-integrated backend systems
+* Data-driven AI applications
+
+---
 
 ## Tech Stack
 
-**AI / LLM**  
+**AI / LLM**
 Python · LangChain · OpenAI · Google Gemini · RAG · Pinecone
 
-**Backend / Data**  
+**Backend / Data**
 FastAPI · SQLAlchemy · SQLite · PostgreSQL
 
-**Development**  
+**Development**
 Git · GitHub · Streamlit · JavaScript · HTML · CSS · Chart.js
+
+---
 
 ## Featured Projects
 
 ### 🍽️ Restaurant AI Chatbot
 
-A RAG-powered conversational AI application for restaurant customer support. It retrieves relevant restaurant information before generating responses, helping answer questions about menus, pricing, deals, reservations, delivery, parking, and general restaurant details.
+A RAG-powered conversational assistant that retrieves restaurant-specific information before generating responses.
 
-[Live Demo](https://restaurant-chatbot-8utyn3zorhp2hejlp54dsl.streamlit.app/) · [Source Code](https://github.com/kinzasabir/restaurant-chatbot)
+**Python · LangChain · OpenAI · Pinecone · RAG · Streamlit**
 
-**Tech:** Python · LangChain · OpenAI · Pinecone · RAG · Streamlit
+[Live Demo](https://restaurant-chatbot-8utyn3zorhp2hejlp54dsl.streamlit.app/) · [Source Code](https://github.com/kinza03/restaurant-chatbot)
 
 ### 🎓 AI-Powered Student Management System
 
-A full-stack academic management system that combines FastAPI, database-backed application logic, analytics dashboards, and Gemini-powered academic insights. It supports student performance tracking, attendance analysis, data visualization, and AI-assisted recommendations.
+A full-stack academic management system combining FastAPI, database-backed application logic, analytics, and Gemini-powered insights.
 
-[Live Demo](https://student-management-system-rosy-delta.vercel.app/) · [Source Code](https://github.com/kinzasabir/student-management-system)
+**Python · FastAPI · SQLAlchemy · Google Gemini · JavaScript**
 
-**Tech:** Python · FastAPI · SQLAlchemy · Google Gemini · SQLite / PostgreSQL
+[Source Code](https://github.com/kinza03/student-management-system)
+
+---
 
 ## Currently Learning
 
-Currently learning: Advanced RAG · LLM Evaluation · AI Agents · Production AI Architecture · Machine Learning Fundamentals
+Advanced RAG · LLM Evaluation · AI Agents · Machine Learning
+
+---
 
 ## Career Direction
 
-I am working toward AI / LLM Engineering, with a focus on building practical AI systems that solve real-world problems. I am especially interested in applications where LLMs, retrieval, backend systems, and structured data work together.
+Building toward AI / LLM Engineering through practical projects that connect intelligent models with real software systems.
+
+---
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/kinzasabir/) · [GitHub](https://github.com/kinzasabir)
+[LinkedIn](https://www.linkedin.com/in/kinzasabir/) · [GitHub](https://github.com/kinza03)

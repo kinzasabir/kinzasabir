@@ -38,7 +38,7 @@ A RAG-powered conversational AI application for restaurant customer support. It 
 
 A full-stack academic management system that combines FastAPI, database-backed application logic, analytics dashboards, and Gemini-powered academic insights. It supports student performance tracking, attendance analysis, data visualization, and AI-assisted recommendations.
 
-[Source Code](https://github.com/kinzasabir/student-management-system)
+[Live Demo](https://student-management-system-rosy-delta.vercel.app/) · [Source Code](https://github.com/kinzasabir/student-management-system)
 
 **Tech:** Python · FastAPI · SQLAlchemy · Google Gemini · SQLite / PostgreSQL
 

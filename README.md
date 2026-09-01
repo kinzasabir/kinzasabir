@@ -2,7 +2,7 @@
 
 **Computer Science • AI & Software**
 
-I build practical AI applications that turn ideas into usable products, with a focus on LLMs, RAG, and intelligent software systems.
+I build practical AI applications that turn ideas into usable products, with a focus on **LLMs, Retrieval-Augmented Generation (RAG), and AI-integrated software systems**.
 
 [LinkedIn](https://www.linkedin.com/in/kinzasabir/) · [GitHub](https://github.com/kinzasabir)
 
@@ -19,16 +19,16 @@ I build practical AI applications that turn ideas into usable products, with a f
 Python · LangChain · OpenAI · Google Gemini · RAG · Pinecone
 
 **Backend / Data**
-FastAPI · SQLAlchemy · SQLite · PostgreSQL
+FastAPI · SQLAlchemy · SQLite
 
-**Development**
-Git · GitHub · Streamlit · JavaScript · HTML · CSS · Chart.js
+**Tools & Deployment**
+Git · GitHub · Streamlit
 
 ## Featured Projects
 
 ### 🍽️ Restaurant AI Chatbot
 
-A RAG-powered conversational AI application that retrieves restaurant-specific information before generating responses for customer queries.
+A deployed RAG-powered conversational AI application that retrieves restaurant-specific information before generating responses for customer queries.
 
 **Python · LangChain · OpenAI · Pinecone · RAG · Streamlit**
 
@@ -36,20 +36,20 @@ A RAG-powered conversational AI application that retrieves restaurant-specific i
 
 ### 🎓 AI-Powered Student Management System
 
-A full-stack academic management system combining FastAPI, database-backed application logic, analytics, and Gemini-powered academic insights and recommendations.
+A deployed full-stack academic management system combining FastAPI, database-backed application logic, analytics, and Gemini-powered academic insights and recommendations.
 
-**Python · FastAPI · SQLAlchemy · Google Gemini · JavaScript**
+**Python · FastAPI · SQLAlchemy · Google Gemini**
 
 [Live Demo](https://student-management-system-rosy-delta.vercel.app/) · [Source Code](https://github.com/kinzasabir/student-management-system)
 
-## Currently Learning
+## Currently Exploring
 
-Advanced RAG · LLM Evaluation · AI Agents · Production AI Architecture · Machine Learning
+Advanced RAG · LLM Evaluation · AI Agents · Machine Learning
 
 ## Career Direction
 
-Building toward AI / LLM Engineering through practical projects that connect intelligent models with real software systems.
+Building toward **AI / LLM Engineering** by developing practical systems that connect intelligent models with real-world data, software, and user needs.
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/kinzasabir/) · [GitHub](https://github.com/kinzasabir)
+[LinkedIn](https://www.linkedin.com/in/kinzasabir/) · [GitHub](https://github.com/kinzasabir/)
